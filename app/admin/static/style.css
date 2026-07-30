@@ -1,0 +1,42 @@
+body{
+    background:#f5f7fb;
+}
+
+.list-group-item{
+    border:none;
+    border-radius:0;
+    padding:15px 20px;
+    font-weight:500;
+}
+
+.list-group-item:hover{
+    background:#eef4ff;
+}
+
+.list-group-item.active{
+    background:#aec3e4;
+    color:#fff;
+    border-color:#7facf1;
+}
+
+.card{
+    border:none;
+    border-radius:12px;
+}
+
+.table{
+    background:#fff;
+}
+
+.table thead{
+    background:#808080;
+    color:white;
+}
+
+.btn{
+    border-radius:8px;
+}
+
+footer{
+    font-size:14px;
+}

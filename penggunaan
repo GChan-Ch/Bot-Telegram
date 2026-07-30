@@ -1,0 +1,21 @@
+TUTORIAL PENGGUNAAN
+
+(NYALAKAN BOT)
+cd Telegram
+python app/main.py
+sampai muncul "Bot sedang berjalan..."
+
+(NYALAKAN DASHBOARD ADMIN)
+cd Telegram
+uvicorn app.admin.main:app --reload
+
+di bot telegram ketik /start
+nanti dia akan otomatis menjawab
+
+menambah data manual ke database (jika tidak mau menggunakan DASHBOARD ADMIN)
+tiap ada tambahan database bisa run init_db.py
+
+
+(MELIHAT STRUKTUR APLIKASI)
+ketik command :
+tree /F

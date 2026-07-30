@@ -1,0 +1,7 @@
+aiogram
+python-dotenv
+rapidfuzz
+fastapi
+uvicorn
+jinja2
+python-multipart
